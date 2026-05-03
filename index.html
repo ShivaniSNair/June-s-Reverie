@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>June's Reverie | Handmade Crochet</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Floating Decorative Elements -->
+  <div class="floating-elements">
+    <div class="float-petal float-1">&#127801;</div>
+    <div class="float-petal float-2">&#127803;</div>
+    <div class="float-petal float-3">&#129398;</div>
+    <div class="float-petal float-4">&#127801;</div>
+    <div class="float-petal float-5">&#129684;</div>
+    <div class="float-hook float-6">&#129523;</div>
+    <div class="float-hook float-7">&#127801;</div>
+    <div class="float-petal float-8">&#127803;</div>
+    <div class="float-petal float-9">&#129398;</div>
+    <div class="float-petal float-10">&#127801;</div>
+    <div class="float-petal float-11">&#129684;</div>
+    <div class="float-hook float-12">&#129523;</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-placeholder" id="logo-area" style="background-image: url('images/logo.png');"></div>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#shop" class="nav-link">Shop</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#order" class="nav-link">Custom Order</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <button class="icon-btn cart-btn" id="cart-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content">
+      
+      <h1 class="hero-title">
+        <span class="title-line">June's</span>
+        <span class="title-line title-accent">Reverie</span>
+      </h1>
+      <p class="hero-subtitle">Handmade with love</p>
+      <p class="hero-description">Discover our collection of handcrafted crochet pieces, made with care and designed to bring warmth to your everyday life.</p>
+      <div class="hero-buttons">
+        <a href="#shop" class="btn btn-primary">
+          <span>Shop Collection</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="#order" class="btn btn-secondary">
+          <span>Custom Order</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Handmade</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">&#10084;</span>
+          <span class="stat-label">Made with Love</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-section">
+      <div class="hero-image-wrapper">
+        <div class="hero-image-frame">
+          <div class="hero-image-placeholder">
+            <svg viewBox="0 0 200 200" fill="currentColor">
+              <path d="M100 20C80 20 60 40 60 60c0 10 5 20 15 25-5 10-15 15-25 15-10 0-20 5-20 15s10 20 20 20c5 0 10-2 15-5 5 10 15 20 25 25 10-5 20-15 25-25 5 3 10 5 15 5 10 0 20-10 20-20s-10-15-20-15c-10 0-20-5-25-15 10-5 15-15 15-25 0-20-20-40-40-40z"/>
+            </svg>
+            <span class="placeholder-text">Your crochet photo here</span>
+          </div>
+        </div>
+        <div class="floating-badge badge-1">
+          New Arrivals
+        </div>
+        <div class="floating-badge badge-2">
+          Eco-Friendly
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#shop">
+        <span class="scroll-text">Scroll to explore</span>
+        <span class="scroll-line"></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-section">
+    <div class="marquee">
+      <div class="marquee-content">
+        <span class="marquee-item">&#10024; Handmade with Love</span>
+        <span class="marquee-item">&#10024; Custom Orders Welcome</span>
+        <span class="marquee-item">&#10024; Free Shipping on $50+</span>
+        <span class="marquee-item">&#10024; 100% Handcrafted</span>
+        <span class="marquee-item">&#10024; Follow us @and_what_knot</span>
+        <span class="marquee-item">&#10024; Handmade with Love</span>
+        <span class="marquee-item">&#10024; Custom Orders Welcome</span>
+        <span class="marquee-item">&#10024; Free Shipping on $50+</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shop Section -->
+  <section class="shop" id="shop">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">&#10024; Our Collection</span>
+        <h2 class="section-title">Handcrafted with <em>Love</em></h2>
+        <p class="section-subtitle">Each piece is carefully crocheted by hand, using premium yarns and lots of love. Browse our collection or request a custom creation.</p>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="category-filter">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="amigurumi">Amigurumi</button>
+        <button class="filter-btn" data-category="wearables">Wearables</button>
+        <button class="filter-btn" data-category="home">Home Decor</button>
+        <button class="filter-btn" data-category="accessories">Accessories</button>
+        <button class="filter-btn" data-category="seasonal">Seasonal</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- Products will be loaded by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="about-content">
+        <div class="about-image">
+          <div class="about-image-frame">
+            <div class="about-image-placeholder">
+              <svg viewBox="0 0 120 120" fill="currentColor">
+                <circle cx="60" cy="45" r="25"/>
+                <path d="M20 110c0-22 18-40 40-40s40 18 40 40"/>
+              </svg>
+              <span>Creator photo</span>
+            </div>
+          </div>
+          <div class="about-decorative">
+            <div class="decor-circle"></div>
+            <div class="decor-dots"></div>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-tag">&#10024; Our Story</span>
+          <h2 class="section-title">The Heart Behind <em>the Hooks</em></h2>
+          <p class="about-description">Welcome to June's Reverie, where crochet becomes art. Every piece in our collection is lovingly handmade, born from a deep passion for the craft and a dream to share that joy with you.</p>
+          <p class="about-description">From cozy amigurumi friends to elegant wearables, each stitch is placed with intention and care. We believe that handmade items carry a special warmth - a little piece of the maker's heart.</p>
+          <div class="about-features">
+            <div class="feature">
+              <div class="feature-icon">&#127801;</div>
+              <div class="feature-text">
+                <h4>Premium Yarns</h4>
+                <p>Only the softest, highest quality materials</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">&#128150;</div>
+              <div class="feature-text">
+                <h4>Handmade with Love</h4>
+                <p>Every piece crafted by hand</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">&#127752;</div>
+              <div class="feature-text">
+                <h4>Eco-Friendly</h4>
+                <p>Sustainable and mindful practices</p>
+              </div>
+            </div>
+          </div>
+          <a href="https://instagram.com/and_what_knot" target="_blank" class="btn btn-primary">
+            <span>Follow on Instagram</span>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">&#10024; Love Letters</span>
+        <h2 class="section-title">What Our Customers <em>Say</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#11088;&#11088;&#11088;&#11088;&#11088;</div>
+          <p class="testimonial-text">"The cutest amigurumi bunny I've ever seen! My daughter absolutely loves it. The craftsmanship is incredible."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div class="author-info">
+              <span class="author-name">Sarah M.</span>
+              <span class="author-handle">@happy_mom</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#11088;&#11088;&#11088;&#11088;&#11088;</div>
+          <p class="testimonial-text">"Ordered a custom crochet bag and it exceeded all my expectations. So thoughtful and beautifully made!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">E</div>
+            <div class="author-info">
+              <span class="author-name">Emily R.</span>
+              <span class="author-handle">@crafty_em</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#11088;&#11088;&#11088;&#11088;&#11088;</div>
+          <p class="testimonial-text">"The cozy blanket I ordered is absolutely perfect. Soft, warm, and so beautifully crafted. Will order again!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">J</div>
+            <div class="author-info">
+              <span class="author-name">Jessica L.</span>
+              <span class="author-handle">@cozy_home</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Order Section -->
+  <section class="custom-order" id="order">
+    <div class="section-container">
+      <div class="order-content">
+        <div class="order-text">
+          <span class="section-tag">&#10024; Custom Orders</span>
+          <h2 class="section-title">Dream It, We'll <em>Crochet It</em></h2>
+          <p class="order-description">Have something special in mind? We'd love to bring your vision to life! Whether it's a custom color, size, or a completely unique design, just let us know.</p>
+          <div class="order-steps">
+            <div class="step">
+              <div class="step-number">1</div>
+              <div class="step-text">
+                <h4>Share Your Idea</h4>
+                <p>Tell us what you'd like - color, size, style</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-number">2</div>
+              <div class="step-text">
+                <h4>Get a Quote</h4>
+                <p>We'll provide pricing and timeline</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-number">3</div>
+              <div class="step-text">
+                <h4>Receive Your Piece</h4>
+                <p>Handcrafted with love, delivered to you</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="order-form-wrapper">
+          <form class="order-form" id="order-form">
+            <h3>Request a Custom Order</h3>
+            <div class="form-group">
+              <label for="order-name">Your Name</label>
+              <input type="text" id="order-name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="order-email">Email Address</label>
+              <input type="email" id="order-email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="order-instagram">Instagram Handle (optional)</label>
+              <input type="text" id="order-instagram" name="instagram" placeholder="@your_handle">
+            </div>
+            <div class="form-group">
+              <label for="order-type">What would you like?</label>
+              <select id="order-type" name="type" required>
+                <option value="">Select a category</option>
+                <option value="amigurumi">Amigurumi / Stuffed Toy</option>
+                <option value="wearable">Wearable (Hat, Scarf, Top)</option>
+                <option value="home">Home Decor (Blanket, Pillow)</option>
+                <option value="accessory">Accessory (Bag, Keychain)</option>
+                <option value="other">Something Else</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="order-details">Describe your dream piece</label>
+              <textarea id="order-details" name="details" placeholder="Tell us about colors, size, style, any special requests..." rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Request</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">&#10024; Get in Touch</span>
+        <h2 class="section-title">Let's <em>Connect</em></h2>
+        <p class="section-subtitle">Have questions? Want to collaborate? We'd love to hear from you!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </div>
+          <h3>Instagram</h3>
+          <a href="https://instagram.com/and_what_knot" target="_blank">@and_what_knot</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <h3>Email</h3>
+          <a href="mailto:junesreverie@email.com">junesreverie@email.com</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/>
+            </svg>
+          </div>
+          <h3>DM Us</h3>
+          <p>Send us a message on Instagram!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="footer-logo-text">June's Reverie</span>
+          </div>
+          <p class="footer-tagline">Where every stitch tells a story</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/and_what_knot" target="_blank" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#order">Custom Order</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#shop">Amigurumi</a></li>
+            <li><a href="#shop">Wearables</a></li>
+            <li><a href="#shop">Home Decor</a></li>
+            <li><a href="#shop">Accessories</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Follow us on Instagram for the latest creations!</p>
+          <a href="https://instagram.com/and_what_knot" target="_blank" class="btn btn-small">
+            <span>@and_what_knot</span>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 June's Reverie. All rights reserved.</p>
+        <p class="footer-craft">Handcrafted with &#10084; and yarn</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cart-close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <div class="cart-empty" id="cart-empty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        <p>Your cart is empty</p>
+        <span>Add some cute crochet items!</span>
+      </div>
+    </div>
+    <div class="cart-footer" id="cart-footer" style="display: none;">
+      <div class="cart-total">
+        <span>Total</span>
+        <span class="total-amount" id="cart-total">$0.00</span>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkout-btn">
+        <span>Checkout via Instagram</span>
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Product Modal -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="product-modal" id="product-modal">
+      <button class="modal-close" id="modal-close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <div class="modal-content">
+        <div class="modal-image">
+          <div class="modal-image-placeholder" id="modal-image">
+            <span>Product Image</span>
+          </div>
+        </div>
+        <div class="modal-details">
+          <span class="modal-category" id="modal-category">Category</span>
+          <h2 class="modal-title" id="modal-title">Product Name</h2>
+          <div class="modal-price" id="modal-price">$0.00</div>
+          <p class="modal-description" id="modal-description">Product description goes here.</p>
+          <div class="modal-features" id="modal-features">
+            <div class="modal-feature">
+              <span class="feature-icon">&#127801;</span>
+              <span>Premium Yarn</span>
+            </div>
+            <div class="modal-feature">
+              <span class="feature-icon">&#128150;</span>
+              <span>Handmade</span>
+            </div>
+            <div class="modal-feature">
+              <span class="feature-icon">&#128230;</span>
+              <span>Gift Ready</span>
+            </div>
+          </div>
+          <div class="modal-actions">
+            <button class="btn btn-primary" id="modal-add-cart">
+              <span>Add to Cart</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <path d="M16 10a4 4 0 01-8 0"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">&#10024;</span>
+    <span class="toast-message" id="toast-message">Item added to cart!</span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
