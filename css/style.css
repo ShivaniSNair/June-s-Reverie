@@ -1,25 +1,41 @@
+.btn-inline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.btn-small {
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+  min-width: unset;
+  width: auto;
+  height: 2.2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
 /* ===== CSS Variables ===== */
 :root {
-  --blue-50: #eff6ff;
-  --blue-100: #dbeafe;
-  --blue-200: #bfdbfe;
-  --blue-300: #93c5fd;
-  --blue-400: #60a5fa;
-  --blue-500: #3b82f6;
-  --blue-600: #2563eb;
+  --blue-50: #e6f5ff;
+  --blue-100: #cceeff;
+  --blue-200: #99c7ff;
+  --blue-300: #66a0e8;
+  --blue-400: #3379ce;
+  --blue-500: #0052B4;
+  --blue-600: #003a7e;
 
   --cream-50: #f8fafc;
   --cream-100: #f1f5f9;
   --cream-200: #e2e8f0;
 
-  --ice-100: #f0f9ff;
-  --ice-200: #e0f2fe;
-  --ice-300: #bae6fd;
+  --ice-100: #e0f2fe;
+  --ice-200: #bae6fd;
+  --ice-300: #7dd3fc;
 
-  --periwinkle-100: #e0e7ff;
-  --periwinkle-200: #c7d2fe;
-  --periwinkle-300: #a5b4fc;
-  --periwinkle-400: #818cf8;
+  --periwinkle-100: #c7d2fe;
+  --periwinkle-200: #a5b4fc;
+  --periwinkle-300: #818cf8;
+  --periwinkle-400: #6366f1;
 
   --lavender-100: #faf5ff;
   --lavender-200: #f3e8ff;
@@ -50,10 +66,10 @@
   --font-body: 'DM Sans', sans-serif;
   --font-script: 'Great Vibes', cursive;
 
-  --shadow-sm: 0 2px 8px rgba(96, 165, 250, 0.08);
-  --shadow-md: 0 4px 20px rgba(96, 165, 250, 0.12);
-  --shadow-lg: 0 8px 40px rgba(96, 165, 250, 0.16);
-  --shadow-xl: 0 16px 60px rgba(96, 165, 250, 0.2);
+  --shadow-sm: 0 2px 8px rgba(0, 82, 180, 0.1);
+  --shadow-md: 0 4px 20px rgba(0, 82, 180, 0.15);
+  --shadow-lg: 0 8px 40px rgba(0, 82, 180, 0.2);
+  --shadow-xl: 0 16px 60px rgba(0, 82, 180, 0.25);
 
   --radius-sm: 12px;
   --radius-md: 16px;
